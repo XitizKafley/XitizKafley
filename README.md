@@ -7,7 +7,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kshitij-s-7025041a6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.instagram.com/mech_macho/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40mech__macho-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://instagram.com/mech_macho"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40mech__macho-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://hackerone.com/mechmacho"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-mechmacho-494649?style=for-the-badge&logo=hackerone&logoColor=white"></a>
+  <a href="https://github.com/XitizKafley"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-XitizKafley-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
@@ -56,7 +58,9 @@ Before fintech, I engineered real-world automation as an **Automation Engineer a
 ## Let's connect
 
 - 💼 LinkedIn: [linkedin.com/in/kshitij-s-7025041a6](https://www.linkedin.com/in/kshitij-s-7025041a6)
-- 📸 Instagram: [@mech_macho](https://www.instagram.com/mech_macho/)
+- 📸 Instagram: [@mech_macho](https://instagram.com/mech_macho)
+- 🐛 HackerOne: [hackerone.com/mechmacho](https://hackerone.com/mechmacho)
+- 💻 GitHub: [github.com/XitizKafley](https://github.com/XitizKafley)
 - 📍 Gangtok, Sikkim, India
 
 <p align="center"><em>Building safer systems and smarter automation, one workflow at a time.</em></p>
