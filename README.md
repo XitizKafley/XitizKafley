@@ -1,66 +1,39 @@
-<h1 align="center">Hi, I'm Kshitij Sharma 👋</h1>
+# Kshitij Sharma
 
-<p align="center">
-  <strong>Supervisor – Escalations · Tier 2 Fintech · Automation Engineer · Co-founder, BELA</strong><br>
-  Gangtok, Sikkim, India
-</p>
+**Fintech Escalations Supervisor · Automation Engineer · Security Researcher — Gangtok, Sikkim**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kshitij-s-7025041a6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://instagram.com/mech_macho"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40mech__macho-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://hackerone.com/mechmacho"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-mechmacho-494649?style=for-the-badge&logo=hackerone&logoColor=white"></a>
-  <a href="https://github.com/XitizKafley"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-XitizKafley-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+I lead Tier 2 fintech escalations and I build the tooling that makes them faster and safer. Reg E chargebacks, KYC/AML/BSA, RCA, SLA and FCR ownership by day; embedded automation, security tooling and product engineering the rest of the time.
 
----
+[LinkedIn](https://www.linkedin.com/in/kshitij-s-7025041a6) · [HackerOne](https://hackerone.com/mechmacho) · [Instagram](https://instagram.com/mech_macho) · [2048 demo](https://xitizkafley.github.io/arcade-2048/)
 
-## About me
+## Flagship
 
-I work at the intersection of **fintech operations, risk, engineering, and automation**. Currently a **Supervisor – Escalations for OnePay via iEnergizer**, I handle Tier 2 fintech escalations involving **Reg E chargebacks, KYC, AML, and BSA** compliance — with a focus on root-cause analysis (RCA), SLA performance, and first-contact resolution (FCR).
+### [Escalation CRM](https://github.com/XitizKafley/escalation-crm) — AI-assisted triage for fintech escalations
+Explainable scoring over fraud/Reg E/KYC/AML signals, amount and repeat contacts → P1–P4 priority, SLA clock, queue ordered by risk. Built from running real escalation queues. `python3 app.py` and it runs.
 
-Before fintech, I engineered real-world automation as an **Automation Engineer at Mystery Rooms India**, and I'm a **co-founder of BELA**, an AR/VR and blockchain venture incubated at **AIC-SMU**. I'm now bringing those threads together: building automation and exploring security research for high-trust systems.
+## Shipped here
 
-## Experience highlights
+| Project | What it proves |
+|---|---|
+| [security-research-lab](https://github.com/XitizKafley/security-research-lab) | One-repo audit toolkit: WiFi own-network audit UI, headers, ports, logs, password, phishing URL, subdomains — scope enforced in code, tests included |
+| [embedded-room-automation](https://github.com/XitizKafley/embedded-room-automation) | Sensor/relay/electro-pneumatic control logic with safety interlocks, from engineering immersive rooms |
+| [market-risk-journal](https://github.com/XitizKafley/market-risk-journal) | Forex/crypto paper-trading journal + position-size risk calculator. Demo only |
+| [arcade-2048](https://github.com/XitizKafley/arcade-2048) | Playable 2048 in vanilla JS — [live demo](https://xitizkafley.github.io/arcade-2048/) |
+| [easy-coding-practice](https://github.com/XitizKafley/easy-coding-practice) | Algorithms practice: hash maps, binary search, DP — complexity notes + self-tests |
 
-- 🛡️ **Supervisor – Escalations, OnePay (via iEnergizer)** — Tier 2 fintech escalations; Reg E chargebacks, KYC, AML & BSA; RCA, SLA and FCR ownership
-- ⚙️ **Automation Engineer, Mystery Rooms India** — Arduino, Raspberry Pi, sensors, relays and electro-pneumatic systems powering immersive rooms, including Harry Potter and TMNT themes
-- 🚀 **Co-founder, BELA** — AR/VR and blockchain venture; AIC-SMU incubatee
-- 🤝 **Business Development Executive, Nike** — PAN-India activation reaching 200+ participants across 8 cities
+## Track record
 
-## Featured projects & achievements
+- **Supervisor – Escalations, OnePay via iEnergizer** — Tier 2 fintech: Reg E, KYC, AML, BSA; RCA, SLA, FCR
+- **Automation Engineer, Mystery Rooms India** — shipped Arduino/Raspberry Pi, sensor, relay and electro-pneumatic systems for Harry Potter and TMNT rooms
+- **Co-founder, BELA** — AR/VR + blockchain venture, AIC-SMU incubatee
+- **BD Executive, Nike** — led PAN-India activation: 200+ participants, 8 cities
+- **Patent application 202411084461 A** — two-wheel drive system
+- **Led structural build** of a 30 ft Chandrayaan-3 replica; built a manual-transmission go-kart for ISIE
 
-| Project | Highlight |
-| --- | --- |
-| **Patent application 202411084461 A** | Two-wheel drive system |
-| **Chandrayaan-3 replica** | Lead structural role on a 30 ft replica |
-| **Manual transmission go-kart** | Built for ISIE competition |
-| **Immersive room automation** | Sensor, relay and electro-pneumatic control systems for themed escape rooms |
-| **[Z](https://github.com/XitizKafley/Z)** | Early public repository — experiments and work in progress |
+## Stack
 
-## Skills & interests
+Python · JavaScript · Arduino · Raspberry Pi · sensors/relays/pneumatics · AR/VR · blockchain · fintech risk systems · security research
 
-<p>
-  <img alt="KYC AML BSA" src="https://img.shields.io/badge/KYC%20%C2%B7%20AML%20%C2%B7%20BSA-Compliance-2563EB?style=flat-square">
-  <img alt="Reg E Chargebacks" src="https://img.shields.io/badge/Reg%20E-Chargebacks-DC2626?style=flat-square">
-  <img alt="Automation" src="https://img.shields.io/badge/Automation-Engineering-059669?style=flat-square">
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white">
-  <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white">
-  <img alt="AR VR" src="https://img.shields.io/badge/AR%20%2F%20VR-7C3AED?style=flat-square">
-  <img alt="Blockchain" src="https://img.shields.io/badge/Blockchain-F59E0B?style=flat-square">
-  <img alt="Security Research" src="https://img.shields.io/badge/Security-Research-111827?style=flat-square">
-</p>
+Diploma in Mechanical Engineering, LPU · English · Hindi · Nepali · Punjabi
 
-## Education & languages
-
-- 🎓 **Diploma in Mechanical Engineering** — Lovely Professional University (LPU)
-- 🗣️ English · Hindi · Nepali · Punjabi
-
-## Let's connect
-
-- 💼 LinkedIn: [linkedin.com/in/kshitij-s-7025041a6](https://www.linkedin.com/in/kshitij-s-7025041a6)
-- 📸 Instagram: [@mech_macho](https://instagram.com/mech_macho)
-- 🐛 HackerOne: [hackerone.com/mechmacho](https://hackerone.com/mechmacho)
-- 💻 GitHub: [github.com/XitizKafley](https://github.com/XitizKafley)
-- 📍 Gangtok, Sikkim, India
-
-<p align="center"><em>Building safer systems and smarter automation, one workflow at a time.</em></p>
+<img src="https://github-readme-stats.vercel.app/api?username=XitizKafley&show_icons=true&hide_border=true" alt="GitHub stats" height="140">
