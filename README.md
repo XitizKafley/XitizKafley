@@ -37,3 +37,10 @@ Python · JavaScript · Arduino · Raspberry Pi · sensors/relays/pneumatics · 
 Diploma in Mechanical Engineering, LPU · English · Hindi · Nepali · Punjabi
 
 <img src="https://github-readme-stats.vercel.app/api?username=XitizKafley&show_icons=true&hide_border=true" alt="GitHub stats" height="140">
+
+## New live demos
+
+- **Portfolio** — https://xitizkafley.github.io/
+- **Escalation CRM (multi-page)** — Dashboard, Leads, Contacts, Accounts, Deals kanban, Tickets SLA, Tasks, Reports, Settings with email export/import: https://xitizkafley.github.io/escalation-crm/
+- **Sikkim Tourist Helpdesk + Civic Tools** — permits, lowkey places incl. Pakyong, landslide/road news via local RSS, outages, market prices, shared jeeps, Nepali phrases (demo data labelled): https://xitizkafley.github.io/sikkim-tourist-helpdesk/
+- **Typing WPM Test** — 15/30/60s, difficulty, live WPM/accuracy, history: https://xitizkafley.github.io/typing-wpm-test/
