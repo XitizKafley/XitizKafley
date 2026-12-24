@@ -9,15 +9,15 @@ I lead Tier 2 fintech escalations and I build the tooling that makes them faster
 ## Flagship
 
 ### [Escalation CRM](https://github.com/XitizKafley/escalation-crm) — AI-assisted triage for fintech escalations
-Explainable scoring over fraud/Reg E/KYC/AML signals, amount and repeat contacts → P1–P4 priority, SLA clock, queue ordered by risk. Built from running real escalation queues. `python3 app.py` and it runs.
+Explainable scoring over fraud/Reg E/KYC/AML signals, amount and repeat contacts → P1–P4 priority, SLA clock, queue ordered by risk. Built from running real escalation queues. `python3 app.py` and it runs. [Try the live demo](https://xitizkafley.github.io/escalation-crm/).
 
 ## Shipped here
 
 | Project | What it proves |
 |---|---|
-| [security-research-lab](https://github.com/XitizKafley/security-research-lab) | One-repo audit toolkit: WiFi own-network audit UI, headers, ports, logs, password, phishing URL, subdomains — scope enforced in code, tests included |
+| [security-research-lab](https://github.com/XitizKafley/security-research-lab) | One-repo audit toolkit: WiFi own-network audit UI, headers, ports, logs, password, phishing URL, subdomains — scope enforced in code, tests included — [live UI](https://xitizkafley.github.io/security-research-lab/) |
 | [embedded-room-automation](https://github.com/XitizKafley/embedded-room-automation) | Sensor/relay/electro-pneumatic control logic with safety interlocks, from engineering immersive rooms |
-| [market-risk-journal](https://github.com/XitizKafley/market-risk-journal) | Forex/crypto paper-trading journal + position-size risk calculator. Demo only |
+| [market-risk-journal](https://github.com/XitizKafley/market-risk-journal) | Forex/crypto paper-trading journal + position-size risk calculator. Demo only — [live calculator](https://xitizkafley.github.io/market-risk-journal/) |
 | [arcade-2048](https://github.com/XitizKafley/arcade-2048) | Playable 2048 in vanilla JS — [live demo](https://xitizkafley.github.io/arcade-2048/) |
 | [easy-coding-practice](https://github.com/XitizKafley/easy-coding-practice) | Algorithms practice: hash maps, binary search, DP — complexity notes + self-tests |
 
